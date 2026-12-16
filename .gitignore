@@ -39,6 +39,10 @@ Thumbs.db
 # OpenNext
 .open-next
 
+# Upwind
+.arkor/
+.upwind/
+
 # wrangler files
 .wrangler
 .dev.vars*
